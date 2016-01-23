@@ -1,4 +1,4 @@
 ### Frogimine OS
 * A Hybrid designed Kernel
-* Copyleft. Iceberg OS
+* Copyright. Iceberg OS 2016
 * Signed with APACHE LICENSE
