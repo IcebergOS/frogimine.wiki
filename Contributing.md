@@ -19,4 +19,4 @@
 ## 声明
 * 在获取代码时，您获取的代码是以Apache License授权给您的，请尊重并执行协议上的内容，注意：协议具有法律效力！
 * 欢迎任何人改进修改Frogimine内核，但任何修改请尊重Apache License
-* Frogimine所使用的编译工具链：;LLVM/Clang, GNU ld, GNU Make。这三个软件有来自其开发者的协议
+* Frogimine所使用的开发与编译工具链：LLVM/Clang, GNU ld, GNU Make, Qemu。这几个软件有来自其开发者的协议
