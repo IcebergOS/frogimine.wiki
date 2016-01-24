@@ -8,6 +8,9 @@
 * **Drivers/${ARCH}/IOMod/** The driver server which connect the _kernel_ with _userspace driver_
 
 # Kernel Design
+
+![Iceberg OS](iceberg-os.svg)
+
 Frogimine is a **hybird kernel**. It has few in-kernel modules served as drivers, and it also has _driver server_, enables the _userspace driver_
 
 ### Things should be in kernel and kernel space:
