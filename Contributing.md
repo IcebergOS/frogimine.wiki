@@ -5,7 +5,7 @@
 1. 建立与管理Develop分支
 1. 拥有Apache License所赋予的Owner权限
 * 注意：这部分成员的代码版权需标注为Iceberg OS
-不属于Kernel Commiters成员
+### 不属于Kernel Commiters成员
 1. 开Fork并进行改进与修改
 1. 拥有Apache License所赋予的再发步者的权限
 1. 在Fork代码内需包括Apache License和原作者版权声明
