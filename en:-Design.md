@@ -9,7 +9,7 @@
 
 # Kernel Design
 
-![Iceberg OS](iceberg-os.svg)
+![Iceberg OS](http://icebergos.github.io/frogimine/images/iceberg-os-design.svg)
 
 Frogimine is a **hybird kernel**. It has few in-kernel modules served as drivers, and it also has _driver server_, enables the _userspace driver_
 
