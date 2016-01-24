@@ -16,7 +16,7 @@
 `Modified: Bobcao3 bobcaocheng@163.com`
 * 向Master合并时我们需要保留您的修改声明和对修改部分的著作权（同时您也需要对这部分代码负责），但您可以选择将权限和责任交给Iceberg OS
 
-### 任何人在编辑代码时向我们希望您能尊重与使用我们的**代码风格**，这部分在Wiki中有介绍
+### 任何人在编辑代码时向我们希望您能尊重与使用我们的，这部分在Wiki中有介绍:[点击这里](https://github.com/IcebergOS/frogimine/wiki/%E5%BC%80%E5%8F%91%E8%A7%84%E8%8C%83%EF%BC%9A%E6%B3%A8%E9%87%8A)
 
 ## 声明
 * 在获取代码时，您获取的代码是以Apache License授权给您的，请尊重并执行协议上的内容，注意：协议具有法律效力！
