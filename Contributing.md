@@ -12,5 +12,6 @@
 1. 在Fork代码内需包括Apache License和原作者版权声明
 1. 可以用Pull Request向Master合并
 * 注意：您的开发需要在原作版权声明下注上修改声明，例如：
+
 `Modified: Bobcao3 bobcaocheng@163.com`
 * 向Master合并时我们需要保留您的修改声明和对修改部分的著作权（同时您也需要对这部分代码负责），但您可以选择将权限和责任交给Iceberg OS
