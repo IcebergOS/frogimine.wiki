@@ -1,4 +1,4 @@
-*协议的翻译文本**仅供参考**，实际以英文原文为准。*
+*协议的翻译文本**仅供参考**，实际以[英文原文](https://github.com/IcebergOS/iViK/wiki/en:-License)为准。*
 
 ### 版权所有 2016 Iceberg OS
 
