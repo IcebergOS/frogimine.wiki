@@ -1,11 +1,11 @@
 ## Apache License头部注释
 
-这段注释需要放在每个代码文件的头部。参照[LICENSE#L189-L201](https://github.com/IcebergOS/frogimine/blob/master/LICENSE#L189-L201)。
+这段注释需要放在每个代码文件的头部。参照[LICENSE#L189-L201](https://github.com/IcebergOS/iViK/blob/master/LICENSE#L189-L201)。
 
 其中：
 
  * `{yyyy}` = `2016`
- * `{name of copyright owner}`：详见Wiki的“[许可协议（License）](https://github.com/IcebergOS/frogimine/wiki/%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE%EF%BC%88License%EF%BC%89)”部分与“[CONTRIBUTING](https://github.com/IcebergOS/frogimine/wiki/Contributing)”部分
+ * `{name of copyright owner}`：详见Wiki的“[许可协议（License）](https://github.com/IcebergOS/iViK/wiki/%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE%EF%BC%88License%EF%BC%89)”部分与“[CONTRIBUTING](https://github.com/IcebergOS/iViK/wiki/Contributing)”部分
 
 ## 文件元信息
 
