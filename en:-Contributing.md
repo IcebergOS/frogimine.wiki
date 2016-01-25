@@ -6,5 +6,5 @@ Others | Fork | You should mention your modification in the files, e.g. `Modifie
 
 ## Announcement
  * When you get the source, the source is signed by Apache License. Please repect and execute the License. Attention: The License has legal validity.
- * We welcome anyone to modify and improve Frogimine Kernel, but please respect the Apache License
- * Developing tools used by Frogimine: LLVM/Clang, GNU ld, GNU Make, QEMU.
+ * We welcome anyone to modify and improve iViK Kernel, but please respect the Apache License
+ * Developing tools used by iViK: LLVM/Clang, GNU ld, GNU Make, QEMU.
