@@ -1,3 +1,3 @@
-Welcome to Frogimine's wiki!
+Welcome to iViK's wiki!
 
-欢迎来到Frogimine的wiki！
+欢迎来到iViK的wiki！
