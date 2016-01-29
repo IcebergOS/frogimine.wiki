@@ -1,3 +1,3 @@
-Welcome to iViK's wiki!
+Welcome to Cryst's wiki!
 
-欢迎来到iViK的wiki！
+欢迎来到Cryst的wiki！
