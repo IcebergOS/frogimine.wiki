@@ -7,5 +7,5 @@ Iceberg OS中Kernel Commiters的成员 | 从Develop分支PR到Master | 标注为
 
 ## 声明
  * 在获取代码时，您获取的代码是以Apache License授权给您的，请尊重并执行协议上的内容。注意：协议具有法律效力！
- * 欢迎任何人改进修改iViK内核，但任何修改请尊重Apache License。
- * iViK所使用的开发与编译工具链：LLVM/Clang、GNU ld、GNU Make、QEMU。
+ * 欢迎任何人改进修改Cryst内核，但任何修改请尊重Apache License。
+ * Cryst所使用的开发与编译工具链：LLVM/Clang、GNU ld、GNU Make、QEMU、 GNU Gdb。
