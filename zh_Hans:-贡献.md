@@ -2,7 +2,7 @@
 
 成员类别 | 参与贡献的方法 | 版权声明 | 其它权限
 -------- | -------------- | -------- | --------
-Iceberg OS中Kernel Commiters的成员 | 将develop分支合并入Master | 标注为Iceberg OS。 | 合并Pull Request、建立与管理develop分支、Apache License所赋予的Owner权限
+Iceberg OS中Kernel Commiters的成员 | 从Develop分支PR到Master | 标注为Iceberg OS。 | 合并Pull Request、建立与管理develop分支、Apache License所赋予的Owner权限
 其他人 | Fork | 在原作版权声明下注上修改声明，例如：`修改者：Bobcao3 <bobcaocheng@163.com>`。向Master合并时我们需要保留您的修改声明和对修改部分的著作权（同时您也需要对这部分代码负责），但您可以选择将权限和责任交给Iceberg OS。 | Apache License所赋予的再发布者的权限
 
 ## 声明
