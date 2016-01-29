@@ -9,9 +9,9 @@
 
 # Kernel Design
 
-![Iceberg OS](http://icebergos.github.io/iViK/images/iceberg-os-design.svg)
+![Iceberg OS](http://icebergos.github.io/Cryst/images/iceberg-os-design.svg)
 
-iViK is a **hybird kernel**. It has few in-kernel modules served as drivers, and it also has _driver server_, enables the _userspace driver_
+Cryst is a **hybird kernel**. It has few in-kernel modules served as drivers, and it also has _driver server_, enables the _userspace driver_
 
 ### Things should be in kernel and kernel space:
 1. Memory management
