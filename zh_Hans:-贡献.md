@@ -1,11 +1,12 @@
 ## 权限
-
-成员类别 | 参与贡献的方法 | 版权声明 | 其它权限
--------- | -------------- | -------- | --------
-Iceberg OS中Kernel Commiters的成员 | 从Develop分支PR到Master | 标注为Iceberg OS。 | 合并Pull Request、建立与管理develop分支、Apache License所赋予的Owner权限
-其他人 | Fork | 在原作版权声明下注上修改声明，例如：`修改者：Bobcao3 <bobcaocheng@163.com>`。向Master合并时我们需要保留您的修改声明和对修改部分的著作权（同时您也需要对这部分代码负责），但您可以选择将权限和责任交给Iceberg OS。 | Apache License所赋予的再发布者的权限
+Github会告诉你一切的！
+所有“Owners”和“Kernel commiters”权限组的人请使用开发分支来进行开发（如果同时有他人在开发的话）！
+其他人请fork后使用。
+请在权限许可的情况下使用源代码，我们是推荐任何人去使用修改这个内核的！
+你可以考虑加入“Kernel commiters”，请用邮件告知我们！
 
 ## 声明
  * 在获取代码时，您获取的代码是以Apache License授权给您的，请尊重并执行协议上的内容。注意：协议具有法律效力！
  * 欢迎任何人改进修改Cryst内核，但任何修改请尊重Apache License。
+ * 我们推荐将改进代码合并入主分支而不是放着自己用！
  * Cryst所使用的开发与编译工具链：LLVM/Clang、GNU ld、GNU Make、QEMU、 GNU Gdb。
