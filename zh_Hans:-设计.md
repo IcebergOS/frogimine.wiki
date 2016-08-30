@@ -10,7 +10,7 @@
 
 ## 内核设计
 
-![百度脑图](http://icebergos.github.io/Cryst/images/iceberg-os-design.svg)
+![百度脑图](http://icebergos.github.io/Cryst/images/iceberg-os-design-zh_Hans.svg)
 
 Cryst是一个**混合内核**。它有一些处于内核空间的驱动以及_驱动服务器_，使得_用户空间驱动_可以工作。
 
